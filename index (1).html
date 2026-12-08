@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tumkur Agro Farms — Nature. Nurture. Nourish. Integrated dairy, sheep, poultry and mushroom farming.">
+<title>Tumkur Agro Farms | Nature. Nurture. Nourish.</title>
+<style>
+:root{--forest:#123d26;--green:#246b3b;--leaf:#6f9d42;--gold:#d6a83f;--cream:#fbf8ed;--ink:#1e2a20;--muted:#667365}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#fbf8edf2;backdrop-filter:blur(12px);border-bottom:1px solid #e5e2d5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--forest);letter-spacing:.03em}
+.mark{width:46px;height:46px;border:2px solid var(--green);border-radius:50%;display:grid;place-items:center;font-size:24px;background:#eef4e5}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;color:#7a6a37}
+nav{display:flex;gap:26px;font-size:14px;color:#3d5142}nav a:hover{color:var(--leaf)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--forest);color:white;padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--forest);transition:.2s}
+.btn:hover{background:var(--green);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--forest)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#edf3df 0%,#fdf8e9 58%,#e0edcf 100%);padding:76px 0 70px}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-130px;top:-210px;background:radial-gradient(circle,#d8e8bb 0,#d8e8bb88 48%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;color:#6c7d39;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+h1{font-family:Georgia,serif;font-size:clamp(44px,6.3vw,76px);line-height:.98;letter-spacing:-.04em;color:var(--forest);margin:18px 0}
+h1 span{display:block;color:#7b963c;font-size:.58em;letter-spacing:.04em;margin-top:12px}
+.tagline{font:italic 24px Georgia,serif;color:#6e5727;margin:20px 0}
+.lead{max-width:570px;line-height:1.75;color:#526052;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.hero-art{min-height:420px;border-radius:32px;background:linear-gradient(180deg,#b8d9e8 0%,#f8d995 45%,#7caa59 46%,#244f2d 100%);position:relative;overflow:hidden;box-shadow:0 22px 60px #25462b24}
+.sun{position:absolute;top:54px;right:70px;width:90px;height:90px;border-radius:50%;background:#ffe7a0;box-shadow:0 0 60px #ffe7a0}
+.hills{position:absolute;bottom:0;width:100%;height:58%;background:#628b45;clip-path:polygon(0 45%,20% 22%,39% 44%,61% 5%,80% 31%,100% 13%,100% 100%,0 100%)}
+.hills:after{content:"";position:absolute;inset:25% 0 0;background:#214e2e;clip-path:polygon(0 30%,24% 5%,48% 38%,70% 15%,100% 34%,100% 100%,0 100%)}
+.farm-icon{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);font-size:110px;filter:drop-shadow(0 8px 6px #172d2040);z-index:2}
+.art-label{position:absolute;z-index:3;bottom:22px;left:22px;color:white;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+.section{padding:82px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section h2{font:clamp(32px,4vw,46px) Georgia,serif;color:var(--forest);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:white;border:1px solid #e9e6d9;border-radius:22px;padding:26px 22px;box-shadow:0 8px 24px #173b1b08;transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px #173b1b12}.emoji{width:60px;height:60px;border-radius:18px;background:#edf4e5;display:grid;place-items:center;font-size:31px;margin-bottom:18px}
+.card h3{margin:0 0 10px;color:var(--forest);font-size:20px}.card p{margin:0;color:var(--muted);line-height:1.65;font-size:14px}
+.about{background:#173f28;color:#f8f5e9}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{color:#fff}.about p{line-height:1.8;color:#d5e1d2}.pill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.pill{border:1px solid #ffffff42;padding:9px 13px;border-radius:999px;font-size:13px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.value{padding:22px;border-left:3px solid var(--gold);background:#ffffff0c}.value strong{display:block;margin-bottom:8px}
+.contact-box{background:#e9f0dc;border-radius:28px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact-box h2{margin:0 0 10px;font:38px Georgia,serif;color:var(--forest)}.contact-box p{margin:0;color:#586858;line-height:1.7}
+footer{padding:28px 0;background:#102f1e;color:#d7e0d2;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:850px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:52px 0}.hero-art{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column;padding:28px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.brand{font-size:13px}.brand small{font-size:9px}.nav{height:66px}.hero-art{min-height:280px}.section{padding:60px 0}.contact-box h2{font-size:31px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">🌱</span><span>TUMKUR AGRO FARMS<small>NATURE. NURTURE. NOURISH.</small></span></a>
+<nav><a href="#home">Home</a><a href="#ventures">Our Farm</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Get in Touch</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow">Rooted in Tumkur · Growing with Nature</span><h1>TUMKUR <span>AGRO FARMS</span></h1><div class="tagline">Nature. Nurture. Nourish.</div>
+<p class="lead">An integrated farm bringing together thoughtful livestock care, poultry, and mushroom cultivation—built around the goodness of nature and the promise of responsible farming.</p>
+<div class="actions"><a class="btn" href="#ventures">Explore Our Farm</a><a class="btn outline" href="#contact">Contact Us</a></div>
+</div>
+<div class="hero-art" aria-label="Illustration of green hills and a farm"><div class="sun"></div><div class="hills"></div><div class="farm-icon">🐄 🐑 🐓 🍄</div><div class="art-label">An integrated farm · Tumkur, Karnataka</div></div>
+</div></section>
+<section class="section" id="ventures"><div class="wrap"><div class="section-head"><span class="eyebrow">Our Farm Ventures</span><h2>Many gifts of nature, one farm</h2><p>Our integrated approach brings complementary farm activities together under one identity.</p></div>
+<div class="cards">
+<article class="card"><div class="emoji">🐄</div><h3>Dairy Farming</h3><p>Responsible cattle care and a focus on fresh, quality dairy products.</p></article>
+<article class="card"><div class="emoji">🐑</div><h3>Sheep Farming</h3><p>Sheep rearing with attention to animal welfare, husbandry, and farm management.</p></article>
+<article class="card"><div class="emoji">🐓</div><h3>Poultry Farming</h3><p>Farm-raised poultry and eggs with clean, careful practices.</p></article>
+<article class="card"><div class="emoji">🍄</div><h3>Mushroom Cultivation</h3><p>Fresh mushroom cultivation with a mindful approach to growing and handling.</p></article>
+</div></div></section>
+<section class="section about" id="about"><div class="wrap about-grid"><div><span class="eyebrow" style="color:#d8b75c">Our Philosophy</span><h2>Grounded in the soil.<br>Guided by care.</h2><p>Tumkur Agro Farms is envisioned as a locally rooted, diversified farm where each venture contributes to a resilient and responsible agricultural ecosystem. Our promise is simple: nurture the land, care for living beings, and deliver with integrity.</p><div class="pill-list"><span class="pill">Responsible Farming</span><span class="pill">Animal Care</span><span class="pill">Fresh Produce</span><span class="pill">Local Roots</span></div></div>
+<div class="values"><div class="value"><strong>🌿 Nature</strong>Respect for the land and the resources that sustain us.</div><div class="value"><strong>🤲 Nurture</strong>Careful attention to animals, crops, and farm practices.</div><div class="value"><strong>🌾 Nourish</strong>Working toward wholesome products and lasting trust.</div></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact-box"><div><span class="eyebrow">Connect With Us</span><h2>Let’s grow together.</h2><p>For farm enquiries, partnerships, and product availability.<br><strong>Tumkur, Karnataka, India</strong><br><em>Contact details to be added before publishing.</em></p></div><a class="btn" href="mailto:hello@tumkuragrofarms.example">Send an Enquiry ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Tumkur Agro Farms</span><span>Nature. Nurture. Nourish.</span><span>Tumkur, Karnataka, India</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
